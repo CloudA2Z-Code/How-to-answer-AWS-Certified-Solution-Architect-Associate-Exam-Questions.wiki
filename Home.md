@@ -8,14 +8,14 @@ Answer:
 
 1 - What (Observations - Understand the question)
 ================================================
-AWS technologies 
------------------
+Used AWS technologies 
+---------------------
 * AWS global Accelerator
-* AWS ELBs
+* AWS ELBs(Works at Layer 4 i.e. NLB and can cater traffic only within a AWS region)
 * AWS IoTs
 
-Questions highlighted
-----------------------
+Questions/Pain areas highlighted
+--------------------------------
 * High sensitive data or compliance
 * Avoid DNS reconfiguration or lesser infra or network changes.
 * IoT devices
@@ -39,6 +39,9 @@ Application Load Balancers, Network Load Balancers or Amazon EC2 instances
 
 Scenarios you can use:
 ----------------------
-1) Reduce Latency, Improve Performance & Increase Availability
-2) 
-3) NoN Http 
+1) Reduce Latency, Improve Performance & Increase Availability (Fact- By directing your traffic from user to application via AWS backbone on TCP and UDP based Traffic)
+2) Can redirect traffic from an unhealthy service to healthy in < 30 secs. 
+3) You can distribute proportion of traffic across endpoints using weighted traffic mechanism.
+4) Works at Layer 7 (Unless ELB you can route traffic across AWS regions)
+4) NoN Http workloads i.e. Gaming apps(UDP), IoT(MQTT or Voip)
+5) HttP applications also supported - Need static IP
