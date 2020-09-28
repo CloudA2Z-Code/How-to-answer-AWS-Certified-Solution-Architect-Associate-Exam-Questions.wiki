@@ -6,8 +6,8 @@ You are the Solutions Architect for a health insurance service company that want
 Answer:
 =======
 
-What (Observations - Understand the question)
-============================================
+1) What (Observations - Understand the question)
+================================================
 AWS technologies 
 -----------------
 * AWS global Accelerator
@@ -21,14 +21,14 @@ Questions highlighted
 * IoT devices
 
 
-How (How well this scenario can be architected, which AWS services can help)
+2) How (How well this scenario can be architected, which AWS services can help)
 ================================================================================
 * AWS Global Accelerator
 * Route 53
 * Private Link
 
-Why (Analyse the AWS services capability)
-===========================================
+3) Why (Analyse the AWS services capability)
+=============================================
 Service Capabilities:
 ---------------------
 * AWS Global Accelerator - AWS Global Accelerator is a service that improves the availability and performance of your applications with local or global users. It provides static IP addresses that act as a fixed entry point to your application endpoints in a single or multiple AWS Regions, such as your **Application Load Balancers, Network Load Balancers or Amazon EC2 instances**.
