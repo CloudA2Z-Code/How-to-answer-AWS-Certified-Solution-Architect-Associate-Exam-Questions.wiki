@@ -6,7 +6,7 @@ You are the Solutions Architect for a health insurance service company that want
 Answer:
 =======
 
-1 What (Observations - Understand the question)
+1 - What (Observations - Understand the question)
 ================================================
 AWS technologies 
 -----------------
