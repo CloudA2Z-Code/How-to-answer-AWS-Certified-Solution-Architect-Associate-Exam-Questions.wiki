@@ -35,7 +35,7 @@ Service Capabilities:
 
 Compatibility:
 -------------
-**Application Load Balancers, Network Load Balancers or Amazon EC2 instances**.
+Application Load Balancers, Network Load Balancers or Amazon EC2 instances
 
 Scenarios you can use:
 ----------------------
