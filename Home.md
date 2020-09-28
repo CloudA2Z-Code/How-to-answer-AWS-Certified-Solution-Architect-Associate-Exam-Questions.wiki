@@ -21,13 +21,13 @@ Questions highlighted
 * IoT devices
 
 
-2) How (How well this scenario can be architected, which AWS services can help)
+2 - How (How well this scenario can be architected, which AWS services can help)
 ================================================================================
 * AWS Global Accelerator
 * Route 53
 * Private Link
 
-3) Why (Analyse the AWS services capability)
+3 - Why (Analyse the AWS services capability)
 =============================================
 Service Capabilities:
 ---------------------
