@@ -39,5 +39,6 @@ Application Load Balancers, Network Load Balancers or Amazon EC2 instances
 
 Scenarios you can use:
 ----------------------
-- Reduce Latency, Improve Performance & Increase Availability
-non Http 
+1) Reduce Latency, Improve Performance & Increase Availability
+2) 
+3) NoN Http 
