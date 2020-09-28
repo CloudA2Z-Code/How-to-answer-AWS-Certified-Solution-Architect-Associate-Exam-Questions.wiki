@@ -44,4 +44,6 @@ Scenarios you can use:
 3) You can distribute proportion of traffic across endpoints using weighted traffic mechanism.
 4) Works at Layer 7 (Unless ELB you can route traffic across AWS regions)
 4) NoN Http workloads i.e. Gaming apps(UDP), IoT(MQTT or Voip)
-5) HttP applications also supported - Need static IP
+5) HttP applications also supported - Need static IP (AnyCast Static IP to route the traffic inside the AWS networking backbone)
+
+Check out more facts at AWS website: https://aws.amazon.com/global-accelerator/faqs/
